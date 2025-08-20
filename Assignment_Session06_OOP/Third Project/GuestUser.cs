@@ -10,7 +10,7 @@ namespace Assignment_Session06_OOP.Third_Project
     {
         public override Discount GetDiscount()
         {
-            return new BuyOneGetOneDiscount();
+            return new NoDiscount();
         }
         public GuestUser()
         {
