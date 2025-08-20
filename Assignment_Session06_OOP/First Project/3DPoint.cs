@@ -15,7 +15,7 @@ namespace Assignment_Session06_OOP.First_Project
         #endregion
 
         #region Constructors
-        public _3DPoint() { }
+        public _3DPoint() : this(0, 0, 0) { }
         public _3DPoint(int x, int y, int z)
         {
             X = x;
@@ -63,11 +63,8 @@ namespace Assignment_Session06_OOP.First_Project
 
         public object Clone()
         {
-            return new _3DPoint(
-                X = this.X, 
-                Y = this.Y, 
-                Z = this.Z);
+            return new _3DPoint(this.X, this.Y, this.Z);
         }
         #endregion
     }
-    }
+}

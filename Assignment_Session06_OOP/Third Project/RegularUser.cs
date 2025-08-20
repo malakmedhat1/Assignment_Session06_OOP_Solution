@@ -14,7 +14,7 @@ namespace Assignment_Session06_OOP.Third_Project
         }
         public override Discount GetDiscount()
         {
-            PercentageDiscount discount = new PercentageDiscount("Regular User Discount", 0.05m);
+            PercentageDiscount discount = new PercentageDiscount("Regular User Discount", 5m);
             return discount;
         }
     }

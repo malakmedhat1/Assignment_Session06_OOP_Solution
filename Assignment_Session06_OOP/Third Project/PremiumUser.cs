@@ -14,7 +14,7 @@ namespace Assignment_Session06_OOP.Third_Project
         }
         public override Discount GetDiscount()
         {
-            FixedDiscount discount = new FixedDiscount("Premium User Discount", 0.10m);
+            FixedDiscount discount = new FixedDiscount("Premium User Discount", 100m);
             return discount;
 
         }
